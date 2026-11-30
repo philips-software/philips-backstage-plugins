@@ -48,8 +48,8 @@
   "devDependencies": {
     "@backstage/backend-test-utils": "backstage:^",
     "@backstage/cli": "backstage:^",
-    "@types/supertest": "^6.0.3",
-    "supertest": "^7.1.2"
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2"
   },
   "files": [
     "dist",
