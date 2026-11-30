@@ -14,6 +14,6 @@
   "dependencies": {
     "@backstage-community/cli": "portal:./workspaces/repo-tools/packages/cli",
     "@backstage/cli-node": "backstage:^",
-    "@changesets/parse": "^0.4.0"
+    "@changesets/parse": "^1.1.0"
   }
 }
