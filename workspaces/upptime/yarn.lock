@@ -6590,7 +6590,7 @@ __metadata:
     node-fetch: "npm:^3.3.1"
     supertest: "npm:^7.1.2"
     winston: "npm:^3.17.0"
-    yn: "npm:^5.0.0"
+    yn: "npm:^5.1.0"
   languageName: unknown
   linkType: soft
 
@@ -26940,10 +26940,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"yn@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "yn@npm:5.0.0"
-  checksum: 10/f0ec7710d3d697e88a67a46e8072542448f04677a7e6580c56b1b78da202fa5cd73fabba94957d58ee306e4ce6366c5c38c1a9fb7fd76d07ad77a4d1908b66b0
+"yn@npm:^5.1.0":
+  version: 5.1.0
+  resolution: "yn@npm:5.1.0"
+  checksum: 10/1b14400065385e221f054a25a2c770c07910360268a6a542161d968990988a03090cb71fea8c4fd1758b59c5be1b8002fed6fbe338321096b2ee23c8c339d20f
   languageName: node
   linkType: hard
 
